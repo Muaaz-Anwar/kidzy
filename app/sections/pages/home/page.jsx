@@ -160,8 +160,8 @@ function Home() {
       </div>
       {/* cateogry cards start */}
 
-      <div className="flex items-center justify-center w-screen my-5 max-sm:mx-2">
-        <div className="flex items-center justify-between w-screen gap-3 my-2 px-15 max-sm:flex-col max-sm:items-start max-sm:p-0">
+      <div className="flex items-center justify-center my-5 max-sm:mx-2">
+        <div className="flex items-center justify-between w-[1170px] gap-3 my-2 px-15 max-sm:flex-col max-sm:items-start max-sm:p-0">
           <div
             className="w-[270px] max-sm:w-[300px] bg-[#EAE4E9] flex justify-center items-center py-5 pt-10 rounded-[20px] relative"
             style={{ height: "129px" }}
@@ -237,8 +237,8 @@ function Home() {
           </div>
         </div>
       </div>
-      <div className="flex items-center justify-center w-screen my-5 max-sm:mx-2">
-        <div className="flex items-center justify-between w-screen gap-3 my-2 px-15 max-sm:flex-col max-sm:items-start max-sm:p-0">
+      <div className="flex items-center justify-center my-5 max-sm:mx-2">
+        <div className="flex items-center justify-between w-[1170px] gap-3 my-2 px-15 max-sm:flex-col max-sm:items-start max-sm:p-0">
           <div
             className="w-[270px] max-sm:w-[300px] bg-[#FAD2E1] flex justify-center items-center py-5 pt-10 rounded-[20px] relative"
             style={{ height: "129px" }}
